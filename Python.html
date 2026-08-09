@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termux Python Quickstart</title>
+    <style>
+        :root {
+            --bg-color: #050505;
+            --text-color: #e0e0e0;
+            --accent-neon: #ff00ff;
+            --terminal-bg: #111111;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Courier New', Courier, monospace;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        h1, h2, h3 {
+            color: var(--accent-neon);
+            text-shadow: 0 0 8px rgba(255, 0, 255, 0.6);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 1px solid var(--accent-neon);
+            padding-bottom: 5px;
+        }
+
+        p {
+            font-size: 1.1rem;
+        }
+
+        .step-container {
+            margin-bottom: 30px;
+            padding: 15px;
+            border-left: 3px solid var(--accent-neon);
+            background: rgba(255, 0, 255, 0.05);
+        }
+
+        .terminal-block {
+            background-color: var(--terminal-bg);
+            color: #00ff00;
+            padding: 15px;
+            border-radius: 4px;
+            overflow-x: auto;
+            font-size: 1rem;
+            box-shadow: inset 0 0 10px #000000;
+        }
+
+        .command {
+            color: #ffffff;
+            font-weight: bold;
+        }
+
+        .highlight {
+            color: var(--accent-neon);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>> Initializing Python in Termux</h1>
+    <p>This guide covers the fundamental steps to launch Termux, set up a Python environment, and execute your first script right from your mobile device.</p>
+
+    <div class="step-container">
+        <h2>Step 1: Open Termux & Update</h2>
+        <p>Whenever you start a fresh session in Termux, it's best practice to ensure the package lists are up to date. Open your Termux app and type the following command, then press Enter:</p>
+        <div class="terminal-block">
+            $ <span class="command">pkg update && pkg upgrade -y</span>
+        </div>
+        <p><em>Note: If it prompts you during the upgrade, just hit 'Y' or Enter to accept the default settings.</em></p>
+    </div>
+
+    <div class="step-container">
+        <h2>Step 2: Install Python</h2>
+        <p>Termux acts like a minimal Linux environment. To get Python working, you need to pull it from the package repositories.</p>
+        <div class="terminal-block">
+            $ <span class="command">pkg install python -y</span>
+        </div>
+        <p>Once finished, you can verify it installed correctly by checking the version:</p>
+        <div class="terminal-block">
+            $ <span class="command">python --version</span>
+        </div>
+    </div>
+
+    <div class="step-container">
+        <h2>Step 3: Create a Python File</h2>
+        <p>To write code, you need a text editor. <span class="highlight">Nano</span> is a great, simple terminal editor. Let's create a new file named <code>hello.py</code>.</p>
+        <div class="terminal-block">
+            $ <span class="command">nano hello.py</span>
+        </div>
+        <p>This opens the Nano editor. Type out your first line of Python code:</p>
+        <div class="terminal-block">
+            print("Hello, Oliver! System is online.")
+        </div>
+        <p>To save and exit Nano:<br>
+        1. Press <strong>CTRL + X</strong><br>
+        2. Press <strong>Y</strong> to confirm saving.<br>
+        3. Press <strong>Enter</strong> to confirm the file name.</p>
+    </div>
+
+    <div class="step-container">
+        <h2>Step 4: Execute Your Code</h2>
+        <p>Now that your script is saved, you simply tell Python to run that specific file.</p>
+        <div class="terminal-block">
+            $ <span class="command">python hello.py</span>
+        </div>
+        <p>You should see your message print out immediately on the next line. You are now officially coding in Python!</p>
+    </div>
+
+</body>
+</html>
